@@ -1,0 +1,6 @@
+{
+  "name": "Loras Hotel",
+  "description": "Discover Loras Hotel. Explore comfortable stays, premium hospitality and convenient WhatsApp reservations in Punjab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
